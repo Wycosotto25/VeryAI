@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wyco Sotto – Biodata</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-logo">WS</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+  </nav>
+
+  <!-- HOME HERO -->
+  <main class="hero">
+    <div class="hero-card fade-in">
+      <div class="profile-ring">
+        <img src="profile.jpg" alt="Wyco Sotto" class="profile-img" />
+      </div>
+      <h1 class="hero-name">Wyco Dela Peña Sotto</h1>
+      <p class="hero-tag">BSIT Student &nbsp;·&nbsp; ISU Echague</p>
+
+      <div class="info-grid">
+        <div class="info-item"><span class="label">Nickname</span><span class="value">Wyco</span></div>
+        <div class="info-item"><span class="label">Age</span><span class="value">20 years old</span></div>
+        <div class="info-item"><span class="label">Location</span><span class="value">Alicia, Isabela</span></div>
+        <div class="info-item"><span class="label">Course</span><span class="value">BS Information Technology</span></div>
+      </div>
+
+      <p class="hero-desc">Welcome to my personal biodata website. This page contains information about myself, my education, skills, and contact details.</p>
+
+      <div class="btn-row">
+        <a href="about.html" class="btn">Learn More</a>
+        <a href="contact.html" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2025 Wyco Dela Peña Sotto &nbsp;·&nbsp; All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('.nav-links').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

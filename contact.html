@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact – Wyco Sotto</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">WS</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+  </nav>
+
+  <main class="page-main">
+    <div class="page-header fade-in">
+      <h2 class="page-title">Contact</h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="contact-wrapper fade-in">
+
+      <div class="contact-info">
+        <h3>Get In Touch</h3>
+        <p>Feel free to reach out for any inquiries or collaborations.</p>
+
+        <div class="contact-item">
+          <span class="contact-icon">👤</span>
+          <div>
+            <span class="label">Name</span>
+            <span class="value">Wyco D. Sotto</span>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-icon">📍</span>
+          <div>
+            <span class="label">Location</span>
+            <span class="value">Alicia, Isabela</span>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-icon">✉️</span>
+          <div>
+            <span class="label">Email</span>
+            <span class="value">wyco12345@gmail.com</span>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-icon">📞</span>
+          <div>
+            <span class="label">Phone</span>
+            <span class="value">09876543210</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card-deco">
+        <div class="deco-circle"></div>
+        <div class="deco-text">Let's connect!</div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Wyco Dela Peña Sotto &nbsp;·&nbsp; All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('.nav-links').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

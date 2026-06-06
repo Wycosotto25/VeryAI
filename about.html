@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Me – Wyco Sotto</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">WS</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About Me</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+  </nav>
+
+  <main class="page-main">
+    <div class="page-header fade-in">
+      <h2 class="page-title">About Me</h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="about-grid fade-in">
+      <div class="about-img-col">
+        <div class="profile-ring small">
+          <img src="profile.jpg" alt="Wyco Sotto" class="profile-img"/>
+        </div>
+        <p class="quote">"Continuously improving, one line of code at a time."</p>
+      </div>
+
+      <div class="about-text-col">
+        <p>I am <strong>Wyco Dela Peña Sotto</strong>, a 20-year-old student currently taking Bachelor of Science in Information Technology (BSIT) at <strong>Isabela State University – Echague Campus</strong>.</p>
+        <p>I was born in January 2006 and I am currently a second-year student taking my midyear term. I am interested in technology and continuously improving my knowledge and skills in the IT field.</p>
+        <p>During my free time, I enjoy activities that help me relax and stay active:</p>
+
+        <ul class="hobby-list">
+          <li><span class="hobby-icon">🎮</span> Playing Mobile Games</li>
+          <li><span class="hobby-icon">🎬</span> Watching Movies</li>
+          <li><span class="hobby-icon">🏀</span> Playing Basketball</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Wyco Dela Peña Sotto &nbsp;·&nbsp; All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('.nav-links').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
